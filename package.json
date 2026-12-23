@@ -1,23 +1,26 @@
 {
   "name": "@yksanjo/conductor2",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "publishConfig": {
     "access": "public"
   },
   "description": "Conductor V2 — configure the swarm before you fire it. Pick a topology (hierarchical / pipeline / mesh), load a preset (deep research / market bots / web3+security), set the purpose, FIRE: a fleet of Claude Code windows on Fable 5, coordinating over tmux, watched from one cockpit.",
   "bin": {
-    "conductor2": "cli.js"
+    "conductor2": "cli.js",
+    "conductor2-mcp": "mcp.js"
   },
   "main": "lib.js",
   "scripts": {
     "start": "node cli.js up",
     "serve": "node server.js",
+    "mcp": "node mcp.js",
     "eval": "node evals/coordination.mjs",
-    "test": "node test.js"
+    "test": "node test.js && node mcp.test.js"
   },
   "files": [
     "cli.js",
     "server.js",
+    "mcp.js",
     "swarm.js",
     "swarm-say.js",
     "topologies.js",
@@ -28,6 +31,7 @@
     "util.js",
     "adapters/claude-code.js",
     "test.js",
+    "mcp.test.js",
     "evals/coordination.mjs",
     "evals/RESULTS.md",
     "README.md",
