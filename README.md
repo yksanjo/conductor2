@@ -1,3 +1,5 @@
+> **Archived.** Conductor is now focused on the gate: a model-free Claude Code hook that stops agents before they deploy, send, delete or spend. That work lives in [yksanjo/conductor](https://github.com/yksanjo/conductor) (`conductor gate install`). This V2 swarm launcher is no longer developed; `@yksanjo/conductor2@2.0.0` stays on npm as it is. The unmerged swarm MCP server is on the `reviewer-hardening` branch.
+
 # 🎼 Conductor V2 — configure the swarm, then fire
 
 Coordinate Claude Code crews from one local cockpit, with explicit plans and visible handoffs.
